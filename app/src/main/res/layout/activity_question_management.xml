@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/screen_background" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/manage_questions" android:textColor="@color/primary_text" android:textSize="28sp" android:textStyle="bold" />
+        <Spinner android:id="@+id/categorySpinner" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="16dp" />
+        <EditText android:id="@+id/questionTextInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Texte de la question" android:inputType="textMultiLine" android:minLines="2" />
+        <EditText android:id="@+id/choiceAInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Choix A" />
+        <EditText android:id="@+id/choiceBInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Choix B" />
+        <EditText android:id="@+id/choiceCInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Choix C" />
+        <EditText android:id="@+id/choiceDInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Choix D" />
+        <Spinner android:id="@+id/correctChoiceSpinner" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="8dp" />
+        <EditText android:id="@+id/explanationInput" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:hint="Explication" android:inputType="textMultiLine" android:minLines="2" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/saveQuestionButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="16dp" android:text="@string/save_question" app:cornerRadius="16dp" />
+    </LinearLayout>
+</ScrollView>

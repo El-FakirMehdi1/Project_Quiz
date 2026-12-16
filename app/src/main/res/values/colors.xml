@@ -1,0 +1,12 @@
+<resources>
+    <color name="screen_background">#F5F7FB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="primary_text">#182230</color>
+    <color name="secondary_text">#526174</color>
+    <color name="primary">#5267D8</color>
+    <color name="primary_dark">#3849A6</color>
+    <color name="success">#18864B</color>
+    <color name="danger">#C83E4D</color>
+    <color name="warning">#B47A12</color>
+    <color name="neutral">#E7EBF3</color>
+</resources>
